@@ -1,0 +1,4 @@
+import requests
+
+# Script to fetch chart and extract values
+print('Running chart extraction agent...')
